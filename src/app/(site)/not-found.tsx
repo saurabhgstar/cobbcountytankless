@@ -1,0 +1,2 @@
+import { Sections } from "@/components/site/Sections";
+export default function NotFound() { return <><title>Page not found</title><Sections list={[{ id: "a", type: "banner", props: { title: "We can't find that page", intro: "It may have moved. Search for what you need, or go to one of the services below." } }, { id: "b", type: "search", props: {} }, { id: "c", type: "services", props: { title: "Our services" } }]} /></>; }
